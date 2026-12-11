@@ -1,0 +1,16 @@
+{
+  "name": "Study Room",
+  "short_name": "Study Room",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0a0a0c",
+  "theme_color": "#0a0a0c",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3976/3976625.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
